@@ -1,0 +1,168 @@
+{
+  "design_system": {
+    "brand_identity": {
+      "app_name": "Swaasthya — Operating Theatre (OT) Module",
+      "tone": "Clinical, Professional, Efficient, Trustworthy",
+      "visual_style": "Clean, Card-based, Minimalist, High Readability",
+      "logo_url": "https://customer-assets.emergentagent.com/job_37c502d9-f748-4984-9142-f5b988e6b70f/artifacts/4yfxq0ue_1639741901981%20%281%29.jpg"
+    },
+    "colors": {
+      "primary": "#2F6EDB",
+      "primary_light": "#5A9CFF",
+      "secondary": "#5A9CFF",
+      "background": "#F4F7FB",
+      "surface": "#FFFFFF",
+      "text": {
+        "primary": "#1A1A1A",
+        "secondary": "#757575",
+        "tertiary": "#A0A0A0",
+        "inverse": "#FFFFFF"
+      },
+      "status": {
+        "emergency": "#E74C3C",
+        "emergency_bg": "#FDECEC",
+        "success": "#2ECC71",
+        "success_bg": "#EAFAF1",
+        "warning": "#F5A623",
+        "warning_bg": "#FEF5E5",
+        "info": "#3498DB",
+        "info_bg": "#EBF5FB",
+        "neutral": "#95A5A6"
+      },
+      "border": "#E0E0E0"
+    },
+    "typography": {
+      "font_family": "System (San Francisco / Roboto)",
+      "scale": {
+        "h1": { "size": 24, "weight": "700", "line_height": 32 },
+        "h2": { "size": 20, "weight": "600", "line_height": 28 },
+        "h3": { "size": 18, "weight": "600", "line_height": 26 },
+        "body": { "size": 16, "weight": "400", "line_height": 24 },
+        "body_bold": { "size": 16, "weight": "600", "line_height": 24 },
+        "caption": { "size": 14, "weight": "400", "line_height": 20 },
+        "small": { "size": 12, "weight": "400", "line_height": 16 }
+      }
+    },
+    "spacing": {
+      "xs": 4,
+      "s": 8,
+      "m": 16,
+      "l": 24,
+      "xl": 32,
+      "xxl": 48,
+      "layout_padding": 16
+    },
+    "layout": {
+      "radius": {
+        "s": 4,
+        "m": 8,
+        "l": 12,
+        "xl": 16,
+        "round": 999
+      },
+      "shadows": {
+        "card": {
+          "ios": {
+            "shadowColor": "#000",
+            "shadowOffset": { "width": 0, "height": 2 },
+            "shadowOpacity": 0.05,
+            "shadowRadius": 4
+          },
+          "android": {
+            "elevation": 2
+          }
+        },
+        "floating": {
+          "ios": {
+            "shadowColor": "#000",
+            "shadowOffset": { "width": 0, "height": 4 },
+            "shadowOpacity": 0.1,
+            "shadowRadius": 8
+          },
+          "android": {
+            "elevation": 6
+          }
+        }
+      }
+    }
+  },
+  "components": {
+    "buttons": {
+      "primary": {
+        "bg": "#2F6EDB",
+        "text": "#FFFFFF",
+        "radius": 8,
+        "height": 48
+      },
+      "secondary": {
+        "bg": "transparent",
+        "text": "#2F6EDB",
+        "border": "#2F6EDB",
+        "radius": 8,
+        "height": 48
+      },
+      "danger": {
+        "bg": "#E74C3C",
+        "text": "#FFFFFF",
+        "radius": 8
+      }
+    },
+    "cards": {
+      "bg": "#FFFFFF",
+      "radius": 12,
+      "padding": 16,
+      "margin_bottom": 12
+    },
+    "inputs": {
+      "bg": "#F9F9F9",
+      "border": "#E0E0E0",
+      "radius": 8,
+      "height": 48,
+      "padding_horizontal": 12
+    }
+  },
+  "assets": {
+    "icons": {
+      "library": "@expo/vector-icons",
+      "set": "MaterialIcons / Ionicons"
+    },
+    "images": {
+      "logo": "https://customer-assets.emergentagent.com/job_37c502d9-f748-4984-9142-f5b988e6b70f/artifacts/4yfxq0ue_1639741901981%20%281%29.jpg",
+      "avatars": {
+        "doctor": "https://images.unsplash.com/photo-1612349317150-e413f6a5b16d?w=400&q=80",
+        "patient_elderly": "https://images.unsplash.com/photo-1752084794888-0b27a762b6fd?crop=entropy&cs=srgb&fm=jpg&q=85",
+        "patient_woman": "https://images.unsplash.com/photo-1525599428495-0441bd5c67de?crop=entropy&cs=srgb&fm=jpg&q=85",
+        "patient_man": "https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?w=400&q=80"
+      }
+    }
+  },
+  "screens": {
+    "dashboard": {
+      "components": ["GreetingHeader", "SummaryCards", "EmergencyList", "ElectiveList", "ProposedSurgeryAlert"]
+    },
+    "emergency_list": {
+      "components": ["PatientCard", "PriorityBadge"]
+    },
+    "pre_op_assessment": {
+      "sections": ["Demographics", "Vitals", "Labs", "Consent"]
+    },
+    "intra_operative": {
+      "components": ["Timeline", "StatusTracker"]
+    }
+  },
+  "technical_guidelines": {
+    "styling": "StyleSheet",
+    "navigation": "expo-router",
+    "icons": "@expo/vector-icons",
+    "state_management": "React Context or Local State",
+    "testing": "All interactive elements must have testID prop"
+  },
+  "instructions_to_main_agent": [
+    "DO NOT use Tailwind CSS. Use React Native StyleSheet.",
+    "Use the provided colors and spacing constants.",
+    "Ensure all touch targets are at least 44x44 points.",
+    "Implement 'data-testid' for all buttons and inputs.",
+    "Use 'SafeAreaView' for all screens.",
+    "Mock data should be realistic medical data."
+  ]
+}

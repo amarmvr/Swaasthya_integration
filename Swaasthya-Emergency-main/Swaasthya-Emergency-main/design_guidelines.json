@@ -1,0 +1,285 @@
+{
+  "app_info": {
+    "name": "Swaasthya — Emergency Module",
+    "platform": "React Native (Expo SDK 54)",
+    "description": "High-performance emergency triage and management system for hospital staff.",
+    "emotional_tone": "Controlled Urgency, Clinical Precision, Trusted Authority."
+  },
+  "theme": {
+    "colors": {
+      "primary": "#2F6EDB",
+      "primary_light": "#5A9CFF",
+      "background": "#F4F7FB",
+      "surface": "#FFFFFF",
+      "text": {
+        "primary": "#1A1A1A",
+        "secondary": "#64748B",
+        "tertiary": "#94A3B8",
+        "inverse": "#FFFFFF"
+      },
+      "zones": {
+        "red": "#E74C3C",
+        "red_bg": "#FDEDEC",
+        "yellow": "#F5A623",
+        "yellow_bg": "#FEF5E9",
+        "green": "#2ECC71",
+        "green_bg": "#EAFAF1"
+      },
+      "border": "#E2E8F0",
+      "success": "#22C55E",
+      "warning": "#F59E0B",
+      "error": "#EF4444",
+      "info": "#3B82F6"
+    },
+    "typography": {
+      "font_family": {
+        "regular": "System",
+        "medium": "System-Medium",
+        "bold": "System-Bold"
+      },
+      "sizes": {
+        "xs": 12,
+        "sm": 14,
+        "base": 16,
+        "lg": 18,
+        "xl": 20,
+        "2xl": 24,
+        "3xl": 30,
+        "4xl": 36
+      },
+      "line_heights": {
+        "tight": 1.2,
+        "normal": 1.5,
+        "relaxed": 1.75
+      }
+    },
+    "spacing": {
+      "xs": 4,
+      "sm": 8,
+      "md": 12,
+      "lg": 16,
+      "xl": 20,
+      "2xl": 24,
+      "3xl": 32,
+      "4xl": 40
+    },
+    "radius": {
+      "sm": 4,
+      "md": 8,
+      "lg": 12,
+      "xl": 16,
+      "full": 9999
+    },
+    "shadows": {
+      "sm": {
+        "shadowColor": "#000",
+        "shadowOffset": { "width": 0, "height": 1 },
+        "shadowOpacity": 0.05,
+        "shadowRadius": 2,
+        "elevation": 2
+      },
+      "md": {
+        "shadowColor": "#000",
+        "shadowOffset": { "width": 0, "height": 4 },
+        "shadowOpacity": 0.1,
+        "shadowRadius": 6,
+        "elevation": 4
+      },
+      "lg": {
+        "shadowColor": "#000",
+        "shadowOffset": { "width": 0, "height": 10 },
+        "shadowOpacity": 0.1,
+        "shadowRadius": 15,
+        "elevation": 10
+      }
+    }
+  },
+  "components": {
+    "Card": {
+      "base": {
+        "backgroundColor": "#FFFFFF",
+        "borderRadius": 12,
+        "padding": 16,
+        "shadowColor": "#000",
+        "shadowOffset": { "width": 0, "height": 2 },
+        "shadowOpacity": 0.05,
+        "shadowRadius": 4,
+        "elevation": 3
+      }
+    },
+    "Button": {
+      "primary": {
+        "backgroundColor": "#2F6EDB",
+        "borderRadius": 8,
+        "height": 48,
+        "justifyContent": "center",
+        "alignItems": "center",
+        "paddingHorizontal": 24
+      },
+      "secondary": {
+        "backgroundColor": "#EFF6FF",
+        "borderRadius": 8,
+        "height": 48,
+        "justifyContent": "center",
+        "alignItems": "center",
+        "paddingHorizontal": 24
+      },
+      "destructive": {
+        "backgroundColor": "#EF4444",
+        "borderRadius": 8,
+        "height": 48,
+        "justifyContent": "center",
+        "alignItems": "center",
+        "paddingHorizontal": 24
+      },
+      "text_style": {
+        "color": "#FFFFFF",
+        "fontWeight": "600",
+        "fontSize": 16
+      }
+    },
+    "Input": {
+      "container": {
+        "marginBottom": 16
+      },
+      "label": {
+        "fontSize": 14,
+        "fontWeight": "600",
+        "color": "#374151",
+        "marginBottom": 8
+      },
+      "field": {
+        "backgroundColor": "#FFFFFF",
+        "borderWidth": 1,
+        "borderColor": "#E2E8F0",
+        "borderRadius": 8,
+        "paddingHorizontal": 12,
+        "height": 48,
+        "fontSize": 16,
+        "color": "#1A1A1A"
+      },
+      "focused": {
+        "borderColor": "#2F6EDB",
+        "borderWidth": 2
+      }
+    },
+    "Badge": {
+      "base": {
+        "paddingHorizontal": 8,
+        "paddingVertical": 4,
+        "borderRadius": 4,
+        "alignSelf": "flex-start"
+      },
+      "text": {
+        "fontSize": 12,
+        "fontWeight": "600"
+      }
+    }
+  },
+  "layouts": {
+    "ScreenContainer": {
+      "flex": 1,
+      "backgroundColor": "#F4F7FB"
+    },
+    "SafeArea": {
+      "flex": 1
+    },
+    "Header": {
+      "flexDirection": "row",
+      "alignItems": "center",
+      "justifyContent": "space-between",
+      "paddingHorizontal": 20,
+      "paddingVertical": 16,
+      "backgroundColor": "#FFFFFF",
+      "borderBottomWidth": 1,
+      "borderBottomColor": "#F1F5F9"
+    }
+  },
+  "modules": {
+    "Home": {
+      "sections": [
+        "Header (Greeting + Profile)",
+        "StatsRow (3 Cards: Today's Patients, Emergency Cases, Beds Available)",
+        "ModulesGrid (Emergency, OPD, IPD, Triage)"
+      ],
+      "data_mock": {
+        "stats": {
+          "patients_today": 42,
+          "emergency_cases": 8,
+          "beds_available": 12
+        }
+      }
+    },
+    "EmergencyDashboard": {
+      "structure": [
+        "ZoneOverview (Row of 3 cards: Red, Yellow, Green counts)",
+        "FilterTabs (All, Red, Yellow, Green)",
+        "PatientList (Vertical FlatList)"
+      ],
+      "patient_card": {
+        "layout": "Row with Left Border Strip",
+        "elements": ["Name", "Age/Gender", "Time Elapsed", "Chief Complaint", "Vitals Summary (BP, SPO2)"]
+      }
+    },
+    "PatientRecord": {
+      "tabs": [
+        "Profile",
+        "Vitals",
+        "Symptoms/Notes",
+        "Treatment",
+        "Procedures",
+        "Consultation",
+        "Reports",
+        "History",
+        "Disposition"
+      ],
+      "disposition_options": ["ICU", "Ward", "OT", "Discharge", "Transfer Out"]
+    }
+  },
+  "assets": {
+    "images": {
+      "logo": "https://customer-assets.emergentagent.com/job_f94fb2df-6d63-46ca-95a8-780327dc5006/artifacts/btfmaas1_1639741901981%20%281%29.jpg",
+      "doctor_profile": "https://images.pexels.com/photos/19438566/pexels-photo-19438566.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+    },
+    "icons": {
+      "library": "Ionicons",
+      "map": {
+        "home": "home-outline",
+        "emergency": "medkit-outline",
+        "patients": "people-outline",
+        "profile": "person-circle-outline",
+        "vitals": "pulse-outline",
+        "notes": "document-text-outline",
+        "treatment": "bandage-outline",
+        "history": "time-outline",
+        "back": "arrow-back",
+        "add": "add-circle",
+        "alert": "warning",
+        "check": "checkmark-circle"
+      }
+    }
+  },
+  "accessibility": {
+    "touch_targets": {
+      "min_height": 44,
+      "min_width": 44
+    },
+    "contrast": {
+      "text_on_primary": "High (White on Blue)",
+      "text_on_background": "High (Dark Grey on Light Grey)"
+    }
+  },
+  "universal_guidelines": [
+    "Use StyleSheet.create for all styles.",
+    "Do not use inline styles for static properties.",
+    "Ensure all touchable elements have a hitSlop of 10 if smaller than 44px.",
+    "Use SafeAreaView context for layout wrappers.",
+    "Implement consistent error boundaries.",
+    "Use React.memo for list items to optimize performance.",
+    "Handle loading states with skeleton loaders, not just spinners.",
+    "Data-testid attributes are mandatory for all interactive elements.",
+    "Respect the platform-specific navigation patterns (Stack on Android, Native Stack on iOS).",
+    "Use AsyncStorage for all data persistence."
+  ],
+  "instructions_to_main_agent": "Start by setting up the navigation structure with expo-router. Create a 'components' folder for shared UI. Build the 'Home' screen first, then the 'Emergency' layout, then the specific forms. Use the provided colors strictly. Ensure the 'Zone' logic (Red/Yellow/Green) is central to the Emergency module's visual hierarchy."
+}

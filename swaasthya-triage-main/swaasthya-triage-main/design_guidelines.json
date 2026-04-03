@@ -1,0 +1,172 @@
+{
+  "identity": {
+    "name": "Swaasthya — Triage Module",
+    "persona": "Clinical Precision & Trust",
+    "tone": "Professional, Calm, Urgent, Efficient",
+    "platform": "React Native Expo (Mobile)",
+    "orientation": "Portrait Only"
+  },
+  "styling": {
+    "framework": "NativeWind (Tailwind for React Native) or Standard StyleSheet with Tailwind-like values",
+    "theme": "Light Mode (Mandatory for Clinical Visibility)",
+    "safe_area": "Always wrap screens in SafeAreaView",
+    "keyboard_handling": "Use KeyboardAvoidingView with behavior='padding' for forms"
+  },
+  "colors": {
+    "primary": "#2F6EDB",
+    "primary_light": "#5A9CFF",
+    "secondary": "#5A9CFF",
+    "background": "#F4F7FB",
+    "surface": "#FFFFFF",
+    "text": {
+      "primary": "#111827",
+      "secondary": "#6B7280",
+      "tertiary": "#9CA3AF"
+    },
+    "border": "#E5E7EB",
+    "status": {
+      "critical": "#E74C3C",
+      "critical_bg": "#FDE8E8",
+      "warning": "#F5A623",
+      "warning_bg": "#FEF3C7",
+      "success": "#2ECC71",
+      "success_bg": "#DCFCE7",
+      "info": "#3B82F6",
+      "info_bg": "#DBEAFE"
+    },
+    "modules": {
+      "opd": "#2F6EDB",
+      "ipd": "#2ECC71",
+      "triage": "#F5A623",
+      "emergency": "#E74C3C"
+    }
+  },
+  "typography": {
+    "font_family_headings": "Manrope-Bold",
+    "font_family_body": "IBMPlexSans-Regular",
+    "scale": {
+      "h1": { "size": 32, "line_height": 40, "weight": "700" },
+      "h2": { "size": 24, "line_height": 32, "weight": "700" },
+      "h3": { "size": 20, "line_height": 28, "weight": "600" },
+      "body_lg": { "size": 18, "line_height": 28, "weight": "400" },
+      "body_base": { "size": 16, "line_height": 24, "weight": "400" },
+      "body_sm": { "size": 14, "line_height": 20, "weight": "400" },
+      "caption": { "size": 12, "line_height": 16, "weight": "400" }
+    }
+  },
+  "layout_strategies": {
+    "containers": {
+      "screen": "flex-1 bg-[#F4F7FB]",
+      "card": "bg-white rounded-xl shadow-sm p-4 mb-4 border border-gray-100",
+      "header": "bg-white px-4 py-3 flex-row items-center justify-between border-b border-gray-100 shadow-sm z-10"
+    },
+    "grid": {
+      "bento_dashboard": "flex-row flex-wrap gap-4 p-4",
+      "module_card": "w-[47%] aspect-square rounded-2xl p-4 justify-between shadow-sm bg-white border border-gray-100"
+    },
+    "spacing": {
+      "page_padding": 16,
+      "element_gap": 12,
+      "section_gap": 24
+    }
+  },
+  "components": {
+    "Button": {
+      "base": "h-[48px] rounded-lg flex-row items-center justify-center px-6 shadow-sm",
+      "primary": "bg-[#2F6EDB]",
+      "secondary": "bg-white border border-[#2F6EDB]",
+      "danger": "bg-[#E74C3C]",
+      "text_style": "text-white font-semibold text-base",
+      "touch_target": "min-h-[44px] min-w-[44px]"
+    },
+    "Input": {
+      "wrapper": "mb-4",
+      "label": "text-sm font-medium text-gray-700 mb-1.5",
+      "field": "h-[48px] bg-white border border-gray-200 rounded-lg px-4 text-base text-gray-900 focus:border-[#2F6EDB] focus:bg-blue-50/10",
+      "error": "text-xs text-red-500 mt-1"
+    },
+    "Badge": {
+      "base": "px-2.5 py-0.5 rounded-full self-start",
+      "text": "text-xs font-medium"
+    },
+    "StatCard": {
+      "container": "bg-white p-4 rounded-xl shadow-sm flex-1 mr-3 min-w-[140px] border border-gray-50",
+      "label": "text-xs text-gray-500 uppercase tracking-wider mb-1",
+      "value": "text-2xl font-bold text-gray-900",
+      "trend": "text-xs font-medium mt-2"
+    }
+  },
+  "assets": {
+    "images": {
+      "doctor_profile": {
+        "url": "https://images.unsplash.com/photo-1757125736482-328a3cdd9743?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjAzNTl8MHwxfHNlYXJjaHw0fHxmZW1hbGUlMjBkb2N0b3IlMjBwb3J0cmFpdCUyMHByb2Zlc3Npb25hbHxlbnwwfHx8fDE3NzI0NTgwOTF8MA&ixlib=rb-4.1.0&q=85",
+        "alt": "Dr. Nikita Profile"
+      }
+    },
+    "icons": {
+      "library": "Lucide React Native (preferred) or Expo Vector Icons",
+      "mapping": {
+        "home": "Home",
+        "triage": "ClipboardList",
+        "assessment": "Stethoscope",
+        "history": "Clock",
+        "profile": "User",
+        "emergency": "Siren",
+        "opd": "Users",
+        "ipd": "Bed",
+        "back": "ChevronLeft",
+        "menu": "Menu",
+        "plus": "Plus",
+        "check": "CheckCircle",
+        "alert": "AlertTriangle"
+      }
+    }
+  },
+  "screens": {
+    "HomeDashboard": {
+      "path": "app/index.tsx",
+      "features": [
+        "Header: Greeting 'Hello, Dr. Nikita' + Date + Avatar",
+        "Stats Row: Horizontal ScrollView (Patients Waiting, Emergency, Beds)",
+        "Module Grid: 2x2 Layout (OPD, IPD, Triage, Emergency)",
+        "Quick Action FAB: 'New Patient'"
+      ]
+    },
+    "TriageDashboard": {
+      "path": "app/triage/dashboard.tsx",
+      "features": [
+        "Zone Stats: 3 Cards (Red/Yellow/Green) with live counters",
+        "Action Grid: Patient Assessment, Queue, Vitals, Reports",
+        "Big Button: 'Begin Patient Triage' (Primary CTA)",
+        "Recent List: Card list of last 5 triaged patients with Zone Badge"
+      ]
+    },
+    "AssessmentForm": {
+      "path": "app/triage/assessment.tsx",
+      "features": [
+        "Progress Indicator: Steps (Details > Vitals > Symptoms)",
+        "Section 1: Patient Basic Info (Name, Age, Gender - simplified)",
+        "Section 2: Vitals Input (BP, HR, SpO2, Temp, RR) - Use numeric keyboards",
+        "Section 3: Pain Score (Slider 0-10)",
+        "Section 4: Symptoms (Checkbox Grid - Chest Pain, Dyspnea, Bleeding, etc.)",
+        "Footer: 'Analyze & Assign Zone' Button"
+      ]
+    },
+    "TriageResult": {
+      "path": "app/triage/result.tsx",
+      "features": [
+        "Hero: Large colored Zone Badge (animated entry)",
+        "Summary: Patient Name + Calculated Acuity Level",
+        "Vitals Recap: Grid of key vitals entered",
+        "Actions: 'Send to [Zone]' (Primary) + 'Re-Assess' (Secondary)"
+      ]
+    }
+  },
+  "technical_instructions": {
+    "navigation": "Use Expo Router. Stack navigation for flows, Tabs for main sections if needed.",
+    "state_management": "Use React Context or simple local state for this MVP.",
+    "form_handling": "Use React Hook Form + Zod for validation (if complex) or simple controlled inputs.",
+    "responsiveness": "Use flexible layouts (flex-1) and percentage widths. Ensure touch targets > 44px.",
+    "testing": "Add testID to all interactive elements (buttons, inputs)."
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "expo": {
+    "name": "Swaasthya",
+    "slug": "swaasthya",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/images/icon.png",
+    "scheme": "swaasthya",
+    "userInterfaceStyle": "light",
+    "newArchEnabled": true,
+    "ios": {
+      "supportsTablet": true,
+      "infoPlist": {
+        "NSCameraUsageDescription": "Capture patient reports and scan codes",
+        "NSPhotoLibraryUsageDescription": "Upload patient reports from gallery"
+      }
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/images/adaptive-icon.png",
+        "backgroundColor": "#F4F7FB"
+      },
+      "edgeToEdgeEnabled": true,
+      "permissions": [
+        "CAMERA",
+        "VIBRATE",
+        "READ_EXTERNAL_STORAGE"
+      ]
+    },
+    "web": {
+      "bundler": "metro",
+      "output": "static",
+      "favicon": "./assets/images/favicon.png"
+    },
+    "plugins": [
+      "expo-router",
+      [
+        "expo-splash-screen",
+        {
+          "image": "./assets/images/splash-icon.png",
+          "imageWidth": 200,
+          "resizeMode": "contain",
+          "backgroundColor": "#F4F7FB"
+        }
+      ],
+      [
+        "expo-camera",
+        {
+          "cameraPermission": "Capture patient reports and scan codes"
+        }
+      ],
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "Upload patient reports from gallery",
+          "cameraPermission": "Capture patient reports"
+        }
+      ]
+    ],
+    "experiments": {
+      "typedRoutes": true
+    }
+  }
+}

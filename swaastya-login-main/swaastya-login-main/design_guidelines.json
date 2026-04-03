@@ -1,0 +1,209 @@
+{
+  "project_name": "Swaasthya",
+  "platform": "mobile_app",
+  "framework": "Expo React Native",
+  "theme": "light",
+  "typography": {
+    "font_family": "System",
+    "weights": {
+      "regular": "400",
+      "medium": "500",
+      "bold": "700"
+    },
+    "sizes": {
+      "xs": 12,
+      "sm": 14,
+      "base": 16,
+      "lg": 18,
+      "xl": 20,
+      "2xl": 24,
+      "3xl": 30,
+      "4xl": 36
+    },
+    "line_heights": {
+      "tight": 1.2,
+      "normal": 1.5,
+      "relaxed": 1.75
+    }
+  },
+  "colors": {
+    "primary": "#2F6EDB",
+    "primary_light": "#E0E7FF",
+    "secondary": "#F5A623",
+    "background": "#F4F7FB",
+    "surface": "#FFFFFF",
+    "text_primary": "#1E293B",
+    "text_secondary": "#64748B",
+    "border": "#E2E8F0",
+    "success": "#10B981",
+    "error": "#E74C3C",
+    "warning": "#F59E0B",
+    "info": "#3B82F6",
+    "soft_blue": "#E3F2FD",
+    "soft_green": "#E8F5E9",
+    "soft_yellow": "#FFFDE7",
+    "soft_red": "#FFEBEE",
+    "soft_purple": "#F3E5F5"
+  },
+  "spacing": {
+    "xs": 4,
+    "sm": 8,
+    "md": 12,
+    "lg": 16,
+    "xl": 20,
+    "2xl": 24,
+    "3xl": 32,
+    "4xl": 40
+  },
+  "layout": {
+    "container": {
+      "flex": 1,
+      "backgroundColor": "#F4F7FB"
+    },
+    "safe_area": {
+      "flex": 1,
+      "backgroundColor": "#F4F7FB"
+    },
+    "card": {
+      "backgroundColor": "#FFFFFF",
+      "borderRadius": 20,
+      "padding": 24,
+      "shadowColor": "#000",
+      "shadowOffset": { "width": 0, "height": 4 },
+      "shadowOpacity": 0.1,
+      "shadowRadius": 12,
+      "elevation": 5
+    },
+    "grid": {
+      "gap": 16
+    }
+  },
+  "components": {
+    "Button": {
+      "primary": {
+        "backgroundColor": "#2F6EDB",
+        "borderRadius": 9999,
+        "paddingVertical": 16,
+        "alignItems": "center",
+        "width": "100%"
+      },
+      "text": {
+        "color": "#FFFFFF",
+        "fontSize": 16,
+        "fontWeight": "bold"
+      }
+    },
+    "Input": {
+      "container": {
+        "marginBottom": 16
+      },
+      "field": {
+        "backgroundColor": "#FFFFFF",
+        "borderWidth": 1,
+        "borderColor": "#E2E8F0",
+        "borderRadius": 12,
+        "padding": 16,
+        "fontSize": 16,
+        "color": "#1E293B"
+      },
+      "error": {
+        "borderColor": "#E74C3C"
+      },
+      "label": {
+        "fontSize": 14,
+        "color": "#64748B",
+        "marginBottom": 8,
+        "fontWeight": "500"
+      }
+    },
+    "StatusCard": {
+      "width": 140,
+      "height": 100,
+      "padding": 16,
+      "borderRadius": 16,
+      "backgroundColor": "#FFFFFF",
+      "marginRight": 12,
+      "justifyContent": "space-between",
+      "shadowColor": "#000",
+      "shadowOffset": { "width": 0, "height": 2 },
+      "shadowOpacity": 0.05,
+      "shadowRadius": 4,
+      "elevation": 2
+    },
+    "ModuleCard": {
+      "flex": 1,
+      "aspectRatio": 1,
+      "borderRadius": 16,
+      "padding": 16,
+      "justifyContent": "center",
+      "alignItems": "center",
+      "marginBottom": 16
+    }
+  },
+  "assets": {
+    "images": {
+      "logo_placeholder": "https://cdn-icons-png.flaticon.com/512/3063/3063176.png",
+      "medical_illustration": "https://img.freepik.com/free-vector/health-professional-team-concept-illustration_114360-1618.jpg",
+      "doctor_avatar": "https://images.unsplash.com/photo-1612349317150-e413f6a5b16d?auto=format&fit=crop&q=80&w=200&h=200"
+    },
+    "icons": {
+      "library": "@expo/vector-icons",
+      "sets": ["Ionicons", "MaterialCommunityIcons"],
+      "mapping": {
+        "email": "mail-outline",
+        "password": "lock-closed-outline",
+        "eye_off": "eye-off-outline",
+        "eye": "eye-outline",
+        "notification": "notifications-outline",
+        "opd": "stethoscope",
+        "ipd": "bed-outline",
+        "triage": "pulse",
+        "emergency": "medical-bag",
+        "ot": "cut",
+        "alert": "alert-circle-outline"
+      }
+    }
+  },
+  "screens": {
+    "Login": {
+      "structure": [
+        "SafeAreaView",
+        "KeyboardAvoidingView",
+        "ScrollView",
+        "Logo (Centered, Top)",
+        "Title (SWAASTHYA, #2F6EDB)",
+        "Illustration (Flat, Blue tones)",
+        "LoginCard (Floating, White, Rounded 20px)",
+        "EmailInput",
+        "PasswordInput",
+        "ForgotPasswordLink",
+        "KeepMeSignedIn (Checkbox)",
+        "ContinueButton (Pill shape)"
+      ]
+    },
+    "Dashboard": {
+      "structure": [
+        "SafeAreaView",
+        "Header (Greeting, Avatar, Notification)",
+        "ScrollView (Vertical)",
+        "StatusSection (Horizontal Scroll)",
+        "ModulesGrid (2 Columns)",
+        "CriticalAlerts (Bottom Panel)"
+      ]
+    }
+  },
+  "universal_guidelines": [
+    "Use StyleSheet.create for all styles.",
+    "Do not use inline styles for complex components.",
+    "Ensure all touch targets are at least 44x44 points.",
+    "Use SafeAreaView for top-level containers.",
+    "Handle keyboard interactions using KeyboardAvoidingView.",
+    "Add 'data-testid' to all interactive elements.",
+    "Use 'F4F7FB' as the main background color.",
+    "Use '2F6EDB' (Clinical Blue) for primary actions.",
+    "Use 'F5A623' (Amber) for accents and important highlights.",
+    "Keep hierarchy clear with typography weights (Bold for headers, Regular for body).",
+    "For the 'Keep Me Signed In' checkbox, use a custom TouchableOpacity with an Icon if a native checkbox is not available, or use Expo Checkbox."
+  ],
+  "instructions_to_main_agent": "Follow the design guidelines strictly. Implement the Login and Dashboard screens using React Native primitives. Use the provided colors and spacing. For icons, use @expo/vector-icons. Ensure the app runs in Expo Go. Mock the authentication logic as requested."
+}
